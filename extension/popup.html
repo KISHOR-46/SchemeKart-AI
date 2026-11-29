@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 16px;
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .badge {
+      font-size: 10px;
+      font-weight: 700;
+      color: #0d9488;
+      background: #ccfbf1;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #0f2b48;
+      margin: 0;
+    }
+    p {
+      font-size: 12px;
+      color: #475569;
+      line-height: 1.4;
+    }
+    .active-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 10px;
+      padding: 10px;
+      font-size: 11px;
+      color: #166534;
+      margin-bottom: 12px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      background: #0f2b48;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #0b1f35;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="logo.png" alt="Logo" style="width:32px;height:32px;border-radius:8px;object-fit:contain;background:#fff;border:1px solid #e2e8f0;padding:2px;" />
+    <div>
+      <h3 class="title">SchemeKart AI</h3>
+      <span class="badge">Official Portal Assistant</span>
+    </div>
+  </div>
+
+  <div class="active-box">
+    🟢 <strong>Assistant Active:</strong> Whenever you visit any <code>.gov.in</code> or <code>.nic.in</code> website (such as pmkisan.gov.in), the floating AI Copilot button automatically appears in the bottom-right corner!
+  </div>
+
+  <p>Need to apply for a scheme? Click below to launch SchemeKart scheme discovery or open any government portal:</p>
+
+  <a href="https://pmkisan.gov.in" target="_blank" class="btn">Open PM-KISAN Portal</a>
+</body>
+</html>

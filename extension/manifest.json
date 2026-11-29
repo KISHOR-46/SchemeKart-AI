@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "SchemeKart AI - Official Portal Assistant",
+  "version": "1.2",
+  "description": "Floating AI Assistant that guides citizens directly on official Indian and Tamil Nadu Government scheme portals (pmkisan.gov.in, mudra.org.in, tn.gov.in, etc.)",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "*://*.gov.in/*",
+    "*://gov.in/*",
+    "*://*.nic.in/*",
+    "*://nic.in/*",
+    "*://*.org.in/*",
+    "*://*.in/*",
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.gov.in/*",
+        "*://gov.in/*",
+        "*://*.nic.in/*",
+        "*://nic.in/*",
+        "*://*.org.in/*",
+        "*://*.in/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "SchemeKart AI Portal Assistant",
+    "default_popup": "popup.html",
+    "default_icon": "logo.png"
+  },
+  "icons": {
+    "16": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["logo.png"],
+      "matches": ["*://*/*"]
+    }
+  ]
+}

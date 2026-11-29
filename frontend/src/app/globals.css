@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0f2b48;
+  --primary-hover: #0b1f35;
+  --accent: #0d9488;
+  --accent-light: #ccfbf1;
+}
+
+html {
+  overflow-x: clip;
+  scrollbar-gutter: stable;
+  scroll-behavior: smooth;
+  width: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  overflow-x: clip;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc;
+  color: #0f172a;
+  position: relative;
+}
+
+/* Custom sleek cyber scrollbar for dark pages like /login */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020b12;
+}
+::-webkit-scrollbar-thumb {
+  background: #0d9488;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #14b8a6;
+}
+
+/* Prevent layout shifts */
+* {
+  box-sizing: border-box;
+}
+
+/* Lock main wrappers from horizontal overflow wobble */
+#__next, main {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.06);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 8s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 6s ease-in-out infinite;
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(40px, -30px) scale(1.15);
+  }
+}
+
+@keyframes driftReverse {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-40px, 30px) scale(1.12);
+  }
+}
+
+.animate-drift {
+  animation: drift 14s ease-in-out infinite;
+}
+
+.animate-drift-reverse {
+  animation: driftReverse 18s ease-in-out infinite;
+}
+
+@keyframes auroraGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-aurora {
+  background-size: 200% 200%;
+  animation: auroraGradient 15s ease infinite;
+}
+
+@keyframes perspectiveBreath {
+  0%, 100% {
+    transform: scale(1.02);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+.animate-perspective-breath {
+  animation: perspectiveBreath 16s ease-in-out infinite;
+}
+
+@keyframes scanBeam {
+  0% {
+    top: -20%;
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.6;
+  }
+  70% {
+    opacity: 0.6;
+  }
+  100% {
+    top: 120%;
+    opacity: 0;
+  }
+}
+
+.animate-scan-beam {
+  animation: scanBeam 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes tunnelPulse {
+  0% {
+    transform: translate(-50%, -50%) scale(0.2) rotate(0deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.75;
+  }
+  80% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.8) rotate(0deg);
+    opacity: 0;
+  }
+}
+
+.animate-tunnel-pulse-1 {
+  animation: tunnelPulse 8s cubic-bezier(0.1, 0.7, 0.3, 1) infinite;
+}
+
+.animate-tunnel-pulse-2 {
+  animation: tunnelPulse 8s cubic-bezier(0.1, 0.7, 0.3, 1) infinite 2.5s;
+}
+
+.animate-tunnel-pulse-3 {
+  animation: tunnelPulse 8s cubic-bezier(0.1, 0.7, 0.3, 1) infinite 5s;
+}
+
+@keyframes particleUp {
+  0% {
+    transform: translateY(100vh) translateX(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  80% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-20vh) translateX(30px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.animate-particle-1 { animation: particleUp 12s linear infinite 0s; }
+.animate-particle-2 { animation: particleUp 15s linear infinite 2s; }
+.animate-particle-3 { animation: particleUp 11s linear infinite 4s; }
+.animate-particle-4 { animation: particleUp 14s linear infinite 6s; }
+.animate-particle-5 { animation: particleUp 13s linear infinite 8s; }
+.animate-particle-6 { animation: particleUp 16s linear infinite 10s; }
+.animate-particle-7 { animation: particleUp 10s linear infinite 3s; }
+.animate-particle-8 { animation: particleUp 17s linear infinite 7s; }
