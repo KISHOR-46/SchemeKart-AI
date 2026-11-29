@@ -70,7 +70,7 @@ export default function Navbar() {
                   {t("brand_scope_pill")}
                 </span>
               </div>
-              <p className="text-[11px] text-slate-500 font-medium tracking-normal mt-1">
+              <p className="text-[10px] sm:text-[11px] text-slate-500 font-medium tracking-normal mt-0.5 sm:mt-1 truncate max-w-[170px] sm:max-w-none">
                 {t("brand_tagline")}
               </p>
             </div>
@@ -96,8 +96,8 @@ export default function Navbar() {
             })}
           </nav>
 
-          {/* Right: Controls & Language Selector (Rock-Solid Permanent Layout) */}
-          <div className="hidden md:flex items-center gap-3 shrink-0">
+          {/* Right: Controls & Language Selector (Rock-Solid Permanent Layout for Laptop/Desktop) */}
+          <div className="hidden lg:flex items-center gap-3 shrink-0">
             {/* Trilingual Language Selector with Stable Button Widths */}
             <div className="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200 text-xs font-semibold">
               <Globe className="w-3.5 h-3.5 text-slate-400 ml-1.5 mr-1 shrink-0" />

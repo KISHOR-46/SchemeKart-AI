@@ -76,15 +76,17 @@ export default function LoginPage() {
     }
   }, [router]);
 
-  // Ensure body background matches dark theme and strictly lock page from scrolling
+  // Ensure body background matches dark theme and strictly lock page from scrolling on laptop/desktop
   useEffect(() => {
     const prevBg = document.body.style.backgroundColor;
     const prevBodyOverflow = document.body.style.overflow;
     const prevHtmlOverflow = document.documentElement.style.overflow;
 
     document.body.style.backgroundColor = "#020b12";
-    document.body.style.overflow = "hidden";
-    document.documentElement.style.overflow = "hidden";
+    if (typeof window !== "undefined" && window.innerWidth >= 640) {
+      document.body.style.overflow = "hidden";
+      document.documentElement.style.overflow = "hidden";
+    }
 
     return () => {
       document.body.style.backgroundColor = prevBg;
@@ -270,7 +272,7 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="h-screen max-h-screen w-full flex flex-col justify-between items-center bg-[#020b12] text-slate-100 font-sans relative overflow-hidden select-none selection:bg-teal-500 selection:text-white">
+    <div className="h-full min-h-[100dvh] sm:h-screen sm:max-h-screen w-full flex flex-col justify-between items-center bg-[#020b12] text-slate-100 font-sans relative overflow-y-auto sm:overflow-hidden select-none selection:bg-teal-500 selection:text-white">
       
       {/* High-End Dynamic Geometric Perspective Background with Canvas Animation - Strictly Fixed to Viewport */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
@@ -747,9 +749,9 @@ export default function LoginPage() {
       </main>
 
       {/* Minimal Discreet Bottom Footer */}
-      <footer className="w-full text-center py-2 z-10 flex-shrink-0">
-        <p className="text-[10px] text-slate-400 font-medium">
-          © {new Date().getFullYear()} SchemeKart AI. Government of India & Government of Tamil Nadu Welfare Portal.
+      <footer className="w-full text-center py-1.5 sm:py-2 px-4 z-10 flex-shrink-0">
+        <p className="text-[9.5px] sm:text-[10px] text-slate-400 font-medium">
+          © {new Date().getFullYear()} SchemeKart AI • Central & State Citizen Welfare Portal
         </p>
       </footer>
     </div>

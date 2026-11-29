@@ -106,7 +106,7 @@ export default function HomePage() {
                     </span>
                   </div>
                   <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">
-                    {lang === "ta" ? "32+ சரிபார்க்கப்பட்ட திட்டங்கள்" : lang === "hi" ? "32+ सत्यापित योजनाएं" : "32+ Verified Programs"}
+                    {lang === "ta" ? "72+ சரிபார்க்கப்பட்ட திட்டங்கள்" : lang === "hi" ? "72+ सत्यापित योजनाएं" : "72+ Verified Programs"}
                   </span>
                 </div>
 

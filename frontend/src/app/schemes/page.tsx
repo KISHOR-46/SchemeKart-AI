@@ -359,12 +359,12 @@ export default function SchemesPage() {
               </div>
 
               {/* Jurisdiction Scope Tabs */}
-              <div className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl text-xs font-semibold w-full sm:w-auto justify-center">
+              <div className="grid grid-cols-3 sm:flex items-center gap-1 sm:gap-1.5 bg-slate-100 p-1 rounded-xl text-[11px] sm:text-xs font-semibold w-full sm:w-auto text-center">
                 <button
                   type="button"
                   onClick={() => setSelectedJurisdiction("All")}
-                  className={`px-3 py-1.5 rounded-lg transition-all ${
-                    selectedJurisdiction === "All" ? "bg-white text-[#0f2b48] shadow-xs font-bold" : "text-slate-600"
+                  className={`px-1.5 sm:px-3 py-1.5 rounded-lg transition-all truncate ${
+                    selectedJurisdiction === "All" ? "bg-white text-[#0f2b48] shadow-xs font-bold" : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
                   {t("all_schemes_count")} ({schemes.length})
@@ -372,8 +372,8 @@ export default function SchemesPage() {
                 <button
                   type="button"
                   onClick={() => setSelectedJurisdiction("Central")}
-                  className={`px-3 py-1.5 rounded-lg transition-all ${
-                    selectedJurisdiction === "Central" ? "bg-white text-orange-800 shadow-xs font-bold" : "text-slate-600"
+                  className={`px-1.5 sm:px-3 py-1.5 rounded-lg transition-all truncate ${
+                    selectedJurisdiction === "Central" ? "bg-white text-orange-800 shadow-xs font-bold" : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
                   {t("central_schemes_count")} ({schemes.filter((s) => s.jurisdiction === "Central").length})
@@ -381,8 +381,8 @@ export default function SchemesPage() {
                 <button
                   type="button"
                   onClick={() => setSelectedJurisdiction("State")}
-                  className={`px-3 py-1.5 rounded-lg transition-all ${
-                    selectedJurisdiction === "State" ? "bg-white text-teal-800 shadow-xs font-bold" : "text-slate-600"
+                  className={`px-1.5 sm:px-3 py-1.5 rounded-lg transition-all truncate ${
+                    selectedJurisdiction === "State" ? "bg-white text-teal-800 shadow-xs font-bold" : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
                   {t("state_schemes_count")} ({schemes.filter((s) => s.jurisdiction === "State").length})

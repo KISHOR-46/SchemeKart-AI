@@ -69,7 +69,7 @@ export default function Footer() {
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-slate-500 text-[11px]">
           <p>{t("footer_copyright")}</p>
           <div className="flex items-center gap-4">
-            <span className="text-emerald-400">● 14 Verified Schemes Active</span>
+            <span className="text-emerald-400">● 72 Verified Schemes Active</span>
             <span>English • தமிழ் • हिन्दी</span>
           </div>
         </div>
