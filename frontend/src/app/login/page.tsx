@@ -76,6 +76,13 @@ export default function LoginPage() {
     }
   }, [router]);
 
+  // Pre-warm cloud backend on mount so OTP request is fast even after Render free-tier sleep
+  useEffect(() => {
+    fetch(`${API_BASE}/api/health`).catch(() => {
+      // Ignore background wake-up failures
+    });
+  }, []);
+
   // Ensure body background matches dark theme and strictly lock page from scrolling on laptop/desktop
   useEffect(() => {
     const prevBg = document.body.style.backgroundColor;
